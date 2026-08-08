@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Carta, horario, ubicación y contacto de El Bósforo Kebab en Valencia."
+    >
+
+    <title>El Bósforo Kebab</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENÚ SUPERIOR -->
+    <header class="cabecera">
+
+        <nav class="navegacion">
+
+            <a href="#inicio" class="logo">
+                El Bósforo
+            </a>
+
+            <button
+                id="botonNavegacion"
+                class="boton-navegacion"
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div
+                id="enlacesNavegacion"
+                class="enlaces-navegacion"
+            >
+                <a href="#inicio">Inicio</a>
+                <a href="#carta">Carta</a>
+                <a href="#horario">Horario</a>
+                <a href="#ubicacion">Ubicación</a>
+                <a href="#preguntas">Preguntas</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main class="pagina">
+
+        <!-- PORTADA -->
+        <section id="inicio" class="portada">
+
+            <img
+                src="logo-bosforo.png"
+                alt="Logo de El Bósforo Kebab"
+                class="foto-portada"
+            >
+
+            <div class="contenido-portada">
+
+                <p class="etiqueta">
+                    BAR · DÖNER KEBAB
+                </p>
+
+                <h1>El Bósforo Kebab</h1>
+
+                <h2>El mejor kebab de la ciudad</h2>
+
+                <p class="descripcion-portada">
+                    Kebabs, dürüms, platos y menús preparados al momento.
+                </p>
+
+                <button id="botonMenu">
+                    Ver nuestra carta
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARTA -->
+        <section id="carta" class="seccion-carta">
+
+            <div class="titulo-seccion">
+
+                <p class="etiqueta">
+                    NUESTRA CARTA
+                </p>
+
+                <h2>Elige tu favorito</h2>
+
+                <p>
+                    Consulta nuestros productos, menús y acompañamientos.
+                </p>
+
+            </div>
+
+
+            <!-- CATEGORÍA DÖNER Y DÜRÜM -->
+            <div class="categoria-menu">
+
+                <div class="titulo-categoria">
+                    <span>🌯</span>
+
+                    <div>
+                        <h3>Döner y dürüm</h3>
+                        <p>Elige pan normal o dürüm.</p>
+                    </div>
+                </div>
+
+
+                <div class="rejilla-productos">
+
+                    <article class="producto">
+
+                        <div class="informacion-producto">
+
+                            <h4>Döner normal</h4>
+
+                            <p>
+                                Carne de cordero, lechuga, tomate,
+                                cebolla, col lombarda y salsas.
+                            </p>
+
+                            <div class="precios">
+
+                                <span>
+                                    Normal
+                                    <strong>4,00 €</strong>
+                                </span>
+
+                                <span>
+                                    Grande
+                                    <strong>4,50 €</strong>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="producto">
+
+                        <div class="informacion-producto">
+
+                            <h4>Döner de pollo</h4>
+
+                            <p>
+                                Pollo, lechuga, tomate, cebolla,
+                                col lombarda y salsas.
+                            </p>
+
+                            <div class="precios">
+
+                                <span>
+                                    Normal
+                                    <strong>4,00 €</strong>
+                                </span>
+
+                                <span>
+                                    Grande
+                                    <strong>4,50 €</strong>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="producto">
+
+                        <div class="informacion-producto">
+
+                            <h4>Döner mixto</h4>
+
+                            <p>
+                                Mezcla de pollo y cordero, lechuga,
+                                tomate, cebolla, col lombarda y salsas.
+                            </p>
+
+                            <div class="precios">
+
+                                <span>
+                                    Normal
+                                    <strong>4,00 €</strong>
+                                </span>
+
+                                <span>
+                                    Grande
+                                    <strong>4,50 €</strong>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="producto">
+
+                        <div class="informacion-producto">
+
+                            <h4>Döner solo carne</h4>
+
+                            <p>
+                                Carne de pollo, cordero o mixta
+                                acompañada de nuestras salsas.
+                            </p>
+
+                            <div class="precios">
+
+                                <span>
+                                    Normal
+                                    <strong>4,50 €</strong>
+                                </span>
+
+                                <span>
+                                    Grande
+                                    <strong>5,00 €</strong>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="producto">
+
+                        <div class="informacion-producto">
+
+                            <h4>Döner vegetal</h4>
+
+                            <p>
+                                Lechuga, tomate, cebolla, col lombarda,
+                                queso y salsas.
+                            </p>
+
+                            <div class="precios">
+
+                                <span>
+                                    Normal
+                                    <strong>3,00 €</strong>
+                                </span>
+
+                                <span>
+                                    Grande
+                                    <strong>3,50 €</strong>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="producto">
+
+                        <div class="informacion-producto">
+
+                            <h4>Döner falafel</h4>
+
+                            <p>
+                                Falafel, lechuga, tomate, cebolla,
+                                col lombarda y salsas.
+                            </p>
+
+                            <div class="precios">
+
+                                <span>
+                                    Normal
+                                    <strong>4,00 €</strong>
+                                </span>
+
+                                <span>
+                                    Grande
+                                    <strong>4,50 €</strong>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- CATEGORÍA MENÚS -->
+            <div class="categoria-menu">
+
+                <div class="titulo-categoria">
+                    <span>🍽️</span>
+
+                    <div>
+                        <h3>Menús completos</h3>
+                        <p>Opciones con bebida y acompañamiento.</p>
+                    </div>
+                </div>
+
+
+                <div class="rejilla-productos">
+
+                    <article class="producto producto-destacado">
+
+                        <div class="informacion-producto">
+
+                            <span class="insignia">
+                                MENÚ COMPLETO
+                            </span>
+
+                            <h4>Menú 1</h4>
+
+                            <p>
+                                Carne de kebab en plato, ensalada,
+                                patatas fritas y bebida de 33 cl.
+                            </p>
+
+                            <div class="precio-unico">
+                                6,50 €
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="producto producto-destacado">
+
+                        <div class="informacion-producto">
+
+                            <span class="insignia">
+                                MENÚ COMPLETO
+                            </span>
+
+                            <h4>Menú 2</h4>
+
+                            <p>
+                                Kebab normal, una ración de patatas
+                                y bebida de 33 cl.
+                            </p>
+
+                            <div class="precio-unico">
+                                6,50 €
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- CATEGORÍA ACOMPAÑAMIENTOS -->
+            <div class="categoria-menu">
+
+                <div class="titulo-categoria">
+                    <span>🍟</span>
+
+                    <div>
+                        <h3>Patatas y acompañamientos</h3>
+                        <p>Para completar tu pedido.</p>
+                    </div>
+                </div>
+
+
+                <div class="rejilla-productos">
+
+                    <article class="producto">
+
+                        <div class="informacion-producto">
+
+                            <h4>Patatas bravas</h4>
+
+                            <p>
+                                Ración de patatas bravas con salsa.
+                            </p>
+
+                            <div class="precio-unico">
+                                3,00 €
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="producto">
+
+                        <div class="informacion-producto">
+
+                            <h4>Patatas fritas</h4>
+
+                            <p>
+                                Ración de patatas fritas recién preparadas.
+                            </p>
+
+                            <div class="precio-unico">
+                                2,50 €
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="producto">
+
+                        <div class="informacion-producto">
+
+                            <h4>Döner box</h4>
+
+                            <p>
+                                Caja de carne de kebab con patatas y salsa.
+                            </p>
+
+                            <div class="precios">
+
+                                <span>
+                                    Normal
+                                    <strong>4,00 €</strong>
+                                </span>
+
+                                <span>
+                                    Grande
+                                    <strong>5,00 €</strong>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- PEDIDO RÁPIDO -->
+            <div id="pedidoRapido" class="pedido-rapido">
+
+                <div class="cabecera-pedido">
+
+                    <div>
+                        <p class="etiqueta">TU PEDIDO</p>
+                        <h3>Calcula antes de llamar</h3>
+                    </div>
+
+                    <span id="contadorPedido" class="contador-pedido">
+                        0 productos
+                    </span>
+
+                </div>
+
+                <p id="pedidoVacio" class="pedido-vacio">
+                    Pulsa “Añadir” en los productos de la carta para preparar
+                    un resumen y calcular el total orientativo.
+                </p>
+
+                <div id="contenidoPedido" hidden>
+
+                    <ul id="listaPedido" class="lista-pedido"></ul>
+
+                    <div class="total-pedido">
+                        <span>Total orientativo</span>
+                        <strong id="totalPedido">0,00 €</strong>
+                    </div>
+
+                    <div class="acciones-pedido">
+
+                        <button
+                            id="copiarPedido"
+                            type="button"
+                            class="boton-principal"
+                        >
+                            Copiar resumen
+                        </button>
+
+                        <a
+                            class="boton-secundario"
+                            href="tel:963369307"
+                        >
+                            Llamar para pedir
+                        </a>
+
+                        <button
+                            id="vaciarPedido"
+                            type="button"
+                            class="boton-vaciar"
+                        >
+                            Vaciar pedido
+                        </button>
+
+                    </div>
+
+                    <p
+                        id="mensajePedido"
+                        class="mensaje-pedido"
+                        aria-live="polite"
+                    ></p>
+
+                </div>
+
+            </div>
+
+
+            <p class="aviso-carta">
+                Precios orientativos. Consulta en el local los precios
+                actuales y la disponibilidad.
+            </p>
+
+        </section>
+
+
+        <!-- HORARIO -->
+        <section id="horario" class="seccion-horario">
+
+            <div class="titulo-seccion">
+
+                <p class="etiqueta">
+                    HORARIO
+                </p>
+
+                <h2>¿Cuándo puedes venir?</h2>
+
+                <div id="estadoLocal" class="estado-local">
+                    Comprobando horario...
+                </div>
+
+            </div>
+
+
+            <div class="horario-contenido">
+
+                <div class="lista-horario">
+
+                    <div class="fila-horario">
+
+                        <span>Lunes a domingo</span>
+
+                        <strong>13:00–01:00</strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="aviso-horario">
+
+                    <span class="icono-grande">
+                        🕒
+                    </span>
+
+                    <h3>Abrimos todos los días</h3>
+
+                    <p>
+                        Nuestro horario habitual es de 13:00 a 01:00.
+                        Puede cambiar en festivos o fechas especiales.
+                    </p>
+
+                    <a
+                        class="boton-principal"
+                        href="tel:963369307"
+                    >
+                        Confirmar por teléfono
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- UBICACIÓN -->
+        <section id="ubicacion" class="seccion-ubicacion">
+
+            <div class="titulo-seccion">
+
+                <p class="etiqueta">
+                    UBICACIÓN
+                </p>
+
+                <h2>Estamos en Plaza Honduras</h2>
+
+                <p>
+                    Plaza Honduras, 4, esquina con Calle Serpis, Valencia.
+                </p>
+
+            </div>
+
+
+            <div class="contenedor-mapa">
+
+                <div
+                    id="mapaBloqueado"
+                    class="mapa-bloqueado"
+                >
+
+                    <span aria-hidden="true">
+                        🗺️
+                    </span>
+
+                    <h3>Mapa externo desactivado</h3>
+
+                    <p>
+                        Google Maps solo se cargará si aceptas
+                        su contenido externo.
+                    </p>
+
+                    <button
+                        id="activarMapa"
+                        type="button"
+                        class="boton-principal"
+                    >
+                        Activar mapa
+                    </button>
+
+                </div>
+
+
+                <iframe
+                    id="mapaGoogle"
+                    data-src="https://www.google.com/maps?q=Plaza%20Honduras%204%20Valencia&output=embed"
+                    title="Mapa de El Bósforo Kebab"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen
+                    hidden
+                ></iframe>
+
+            </div>
+
+
+            <div class="acciones-ubicacion">
+
+                <a
+                    class="boton-principal"
+                    href="https://www.google.com/maps/search/?api=1&query=Plaza+Honduras+4+Valencia"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Abrir en Google Maps
+                </a>
+
+                <a
+                    class="boton-secundario"
+                    href="tel:963369307"
+                >
+                    Llamar al local
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <section id="preguntas" class="seccion-preguntas">
+
+            <div class="titulo-seccion">
+
+                <p class="etiqueta">
+                    PREGUNTAS FRECUENTES
+                </p>
+
+                <h2>Información útil</h2>
+
+                <p>
+                    Pulsa sobre cada pregunta para ver la respuesta.
+                </p>
+
+            </div>
+
+
+            <div class="lista-preguntas">
+
+                <article class="pregunta">
+
+                    <button
+                        class="boton-pregunta"
+                        aria-expanded="false"
+                    >
+                        <span>¿Se puede pedir comida para llevar?</span>
+                        <span class="simbolo-pregunta">+</span>
+                    </button>
+
+                    <div class="respuesta-pregunta">
+
+                        <p>
+                            Sí. Puedes pedir en el local o llamar
+                            previamente para consultar y encargar tu pedido.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="pregunta">
+
+                    <button
+                        class="boton-pregunta"
+                        aria-expanded="false"
+                    >
+                        <span>¿Hay opciones vegetarianas?</span>
+                        <span class="simbolo-pregunta">+</span>
+                    </button>
+
+                    <div class="respuesta-pregunta">
+
+                        <p>
+                            La carta incluye döner vegetal y döner de falafel.
+                            Consulta con el personal los ingredientes y salsas.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="pregunta">
+
+                    <button
+                        class="boton-pregunta"
+                        aria-expanded="false"
+                    >
+                        <span>¿Puedo llamar para hacer un pedido?</span>
+                        <span class="simbolo-pregunta">+</span>
+                    </button>
+
+                    <div class="respuesta-pregunta">
+
+                        <p>
+                            Puedes llamar al 96 336 93 07 para consultar
+                            la disponibilidad y realizar tu pedido.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="pregunta">
+
+                    <button
+                        class="boton-pregunta"
+                        aria-expanded="false"
+                    >
+                        <span>¿Cuál es el horario del local?</span>
+                        <span class="simbolo-pregunta">+</span>
+                    </button>
+
+                    <div class="respuesta-pregunta">
+
+                        <p>
+                            El horario habitual es de lunes a domingo,
+                            de 13:00 a 01:00.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="pregunta">
+
+                    <button
+                        class="boton-pregunta"
+                        aria-expanded="false"
+                    >
+                        <span>¿Dónde está El Bósforo Kebab?</span>
+                        <span class="simbolo-pregunta">+</span>
+                    </button>
+
+                    <div class="respuesta-pregunta">
+
+                        <p>
+                            Estamos en Plaza Honduras, 4, esquina con
+                            Calle Serpis, Valencia.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="pregunta">
+
+                    <button
+                        class="boton-pregunta"
+                        aria-expanded="false"
+                    >
+                        <span>¿Qué debo hacer si tengo alergias?</span>
+                        <span class="simbolo-pregunta">+</span>
+                    </button>
+
+                    <div class="respuesta-pregunta">
+
+                        <p>
+                            Informa al personal antes de pedir para consultar
+                            ingredientes, salsas y posibles alérgenos.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="seccion-contacto">
+
+            <div class="titulo-seccion">
+
+                <p class="etiqueta">
+                    CONTACTO
+                </p>
+
+                <h2>Haz tu pedido</h2>
+
+                <p>
+                    Llámanos o ven a visitarnos.
+                </p>
+
+            </div>
+
+
+            <div class="datos-contacto">
+
+                <div class="dato-contacto">
+
+                    <span class="icono-contacto">
+                        📍
+                    </span>
+
+                    <div>
+
+                        <h3>Dirección</h3>
+
+                        <p>
+                            Plaza Honduras, 4<br>
+                            Esquina con Calle Serpis<br>
+                            Valencia
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="dato-contacto">
+
+                    <span class="icono-contacto">
+                        📞
+                    </span>
+
+                    <div>
+
+                        <h3>Teléfono</h3>
+
+                        <a href="tel:963369307">
+                            96 336 93 07
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="dato-contacto">
+
+                    <span class="icono-contacto">
+                        🕒
+                    </span>
+
+                    <div>
+
+                        <h3>Horario</h3>
+
+                        <p>
+                            Lunes a domingo<br>
+                            13:00–01:00
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PIE DE PÁGINA -->
+        <footer>
+
+            <h2>El Bósforo Kebab</h2>
+
+            <p>
+                Kebabs, dürüms y platos preparados al momento.
+            </p>
+
+            <p>
+                Plaza Honduras, 4 · Valencia
+            </p>
+
+            <a href="tel:963369307">
+                96 336 93 07
+            </a>
+
+            <p class="texto-pequeno">
+                Consulta en el local los precios actuales,
+                ingredientes y posibles alérgenos.
+            </p>
+
+            <nav
+                class="enlaces-legales"
+                aria-label="Información legal"
+            >
+
+                <button
+                    type="button"
+                    data-documento-legal="avisoLegal"
+                >
+                    Aviso legal
+                </button>
+
+                <button
+                    type="button"
+                    data-documento-legal="privacidad"
+                >
+                    Privacidad
+                </button>
+
+                <button
+                    type="button"
+                    data-documento-legal="cookies"
+                >
+                    Política de cookies
+                </button>
+
+                <button
+                    type="button"
+                    id="abrirPreferenciasCookies"
+                >
+                    Configurar cookies
+                </button>
+
+            </nav>
+
+        </footer>
+
+    </main>
+
+
+    <!-- ACCESOS RÁPIDOS FLOTANTES -->
+    <div class="acciones-flotantes">
+
+        <!-- UBICACIÓN ARRIBA -->
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Plaza+Honduras+4+Valencia"
+            class="boton-flotante boton-como-llegar"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Cómo llegar a El Bósforo Kebab"
+        >
+            <span>📍</span>
+
+            <span class="texto-boton-flotante">
+                Cómo llegar
+            </span>
+        </a>
+
+
+        <!-- LLAMAR ABAJO -->
+        <a
+            href="tel:963369307"
+            class="boton-flotante boton-llamar"
+            aria-label="Llamar a El Bósforo Kebab"
+        >
+            <span>📞</span>
+
+            <span class="texto-boton-flotante">
+                Llamar
+            </span>
+        </a>
+
+    </div>
+
+
+    <!-- AVISO DE COOKIES -->
+    <aside
+        id="avisoCookies"
+        class="aviso-cookies"
+        aria-label="Aviso de cookies"
+        hidden
+    >
+
+        <div>
+
+            <h2>Tu privacidad</h2>
+
+            <p>
+                Usamos almacenamiento técnico para guardar tu pedido y,
+                solo si lo aceptas, cargamos el mapa externo de Google Maps.
+            </p>
+
+        </div>
+
+
+        <div class="botones-cookies">
+
+            <button
+                id="rechazarCookies"
+                type="button"
+            >
+                Rechazar
+            </button>
+
+            <button
+                id="configurarCookies"
+                type="button"
+            >
+                Configurar
+            </button>
+
+            <button
+                id="aceptarCookies"
+                type="button"
+            >
+                Aceptar
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONFIGURACIÓN DE COOKIES -->
+    <dialog
+        id="modalCookies"
+        class="modal-legal"
+    >
+
+        <div class="cabecera-modal">
+
+            <h2>Configurar cookies</h2>
+
+            <button
+                type="button"
+                class="cerrar-modal"
+                aria-label="Cerrar"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div class="opcion-cookie">
+
+            <div>
+
+                <strong>
+                    Almacenamiento técnico
+                </strong>
+
+                <p>
+                    Necesario para recordar tus preferencias y tu pedido.
+                </p>
+
+            </div>
+
+            <span>
+                Siempre activo
+            </span>
+
+        </div>
+
+
+        <label class="opcion-cookie">
+
+            <div>
+
+                <strong>
+                    Contenido externo de Google Maps
+                </strong>
+
+                <p>
+                    Permite mostrar el mapa dentro de la página.
+                </p>
+
+            </div>
+
+            <input
+                id="permitirMapas"
+                type="checkbox"
+            >
+
+        </label>
+
+
+        <button
+            id="guardarCookies"
+            type="button"
+            class="boton-principal"
+        >
+            Guardar preferencias
+        </button>
+
+    </dialog>
+
+
+    <!-- DOCUMENTOS LEGALES -->
+    <dialog
+        id="modalLegal"
+        class="modal-legal modal-documento"
+    >
+
+        <div class="cabecera-modal">
+
+            <h2 id="tituloLegal">
+                Información legal
+            </h2>
+
+            <button
+                type="button"
+                class="cerrar-modal"
+                aria-label="Cerrar"
+            >
+                ×
+            </button>
+
+        </div>
+
+        <div
+            id="contenidoLegal"
+            class="contenido-legal"
+        ></div>
+
+    </dialog>
+
+
+    <!-- AVISO LEGAL -->
+    <template id="avisoLegal">
+
+        <h3>1. Titular del sitio web</h3>
+
+        <p>
+            En cumplimiento de la Ley 34/2002, se informa de que el titular
+            de este sitio es <mark>[NOMBRE O RAZÓN SOCIAL]</mark>, con
+            NIF/CIF <mark>[NIF/CIF]</mark>, domicilio en Plaza Honduras, 4,
+            Valencia, teléfono 96 336 93 07 y correo
+            <mark>[CORREO ELECTRÓNICO]</mark>.
+        </p>
+
+
+        <h3>2. Finalidad</h3>
+
+        <p>
+            Este sitio ofrece información orientativa sobre la carta,
+            precios, horario, ubicación y formas de contacto
+            de El Bósforo Kebab.
+        </p>
+
+
+        <h3>3. Responsabilidad</h3>
+
+        <p>
+            Los precios, horarios y disponibilidad pueden cambiar.
+            Confírmalos directamente con el establecimiento.
+            Los enlaces a servicios de terceros se rigen por
+            sus propias condiciones.
+        </p>
+
+
+        <h3>4. Propiedad intelectual</h3>
+
+        <p>
+            Los textos, imágenes, logotipos y demás contenidos
+            pertenecen a sus respectivos titulares y no pueden
+            reutilizarse sin autorización.
+        </p>
+
+    </template>
+
+
+    <!-- PRIVACIDAD -->
+    <template id="privacidad">
+
+        <h3>Responsable del tratamiento</h3>
+
+        <p>
+            <mark>[NOMBRE O RAZÓN SOCIAL]</mark>,
+            NIF/CIF <mark>[NIF/CIF]</mark>,
+            correo <mark>[CORREO ELECTRÓNICO]</mark>.
+        </p>
+
+
+        <h3>Datos tratados</h3>
+
+        <p>
+            Esta web no incluye formularios ni crea cuentas.
+            Si llamas al local, los datos que facilites se tratarán
+            únicamente para atender tu consulta o pedido.
+            La calculadora guarda el resumen solo en tu navegador.
+        </p>
+
+
+        <h3>Conservación y derechos</h3>
+
+        <p>
+            Los datos se conservarán durante el tiempo necesario
+            para atender la solicitud y las obligaciones legales
+            aplicables. Puedes solicitar acceso, rectificación,
+            supresión, oposición, limitación o portabilidad
+            escribiendo al correo indicado.
+            También puedes reclamar ante la AEPD.
+        </p>
+
+
+        <h3>Terceros</h3>
+
+        <p>
+            Google Maps solo se carga después de tu consentimiento.
+            Al abrir enlaces externos, se aplican las políticas
+            del proveedor correspondiente.
+        </p>
+
+    </template>
+
+
+    <!-- COOKIES -->
+    <template id="cookies">
+
+        <h3>¿Qué utiliza esta web?</h3>
+
+        <p>
+            La página usa almacenamiento local equivalente
+            a cookies técnicas para recordar el pedido y
+            la elección de privacidad.
+            No utiliza analítica ni publicidad personalizada.
+        </p>
+
+
+        <h3>Elementos almacenados</h3>
+
+        <ul>
+
+            <li>
+                <strong>pedidoBosforo:</strong>
+                conserva tu pedido en este dispositivo
+                hasta que lo vacíes.
+            </li>
+
+            <li>
+                <strong>consentimientoBosforo:</strong>
+                conserva tus preferencias durante
+                un máximo de 24 meses.
+            </li>
+
+        </ul>
+
+
+        <h3>Google Maps</h3>
+
+        <p>
+            Si autorizas el contenido externo, se cargará
+            un mapa de Google, que puede tratar datos técnicos
+            conforme a su propia política.
+            Puedes retirar el permiso en cualquier momento
+            desde “Configurar cookies”.
+        </p>
+
+
+        <h3>Cómo borrar los datos</h3>
+
+        <p>
+            Puedes vaciar el pedido desde la carta,
+            cambiar tus preferencias desde el pie de página
+            o borrar los datos del sitio en tu navegador.
+        </p>
+
+    </template>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
